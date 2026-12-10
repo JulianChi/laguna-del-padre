@@ -8,6 +8,7 @@
   <title>Laguna del Padre | Felipe Carrillo Puerto</title>
   <link rel="icon" href="./marca.png" type="image/png">
   <link rel="stylesheet" href="./estilos-laguna.css">
+  <link rel="stylesheet" href="./galeria-laguna.css">
   <script src="./sitio-laguna.js" defer></script>
 </head>
 <body>
@@ -159,7 +160,7 @@
       <div class="shell">
         <div class="heading-row">
           <div><p class="eyebrow">Evidencias del recorrido</p><h2 id="titulo-galeria">La laguna en imágenes</h2></div>
-          <p>Fotografías de campo del proyecto. Selecciona una imagen para verla completa.</p>
+          <p>Selecciona una foto para ampliarla o baja a los <a href="#videos">videos del recorrido</a>.</p>
         </div>
         <div class="gallery-grid" id="fotos">
           <button class="photo photo-wide" type="button" data-photo data-title="Reflejos de la laguna"><img src="./foto-laguna.webp" alt="La vegetación y el cielo se reflejan en el agua" loading="lazy"><span>Reflejos de la laguna</span></button>
@@ -169,9 +170,38 @@
           <button class="photo" type="button" data-photo data-title="Recolección de residuos en campo"><img src="./foto-jornada.webp" alt="Participante en una actividad de recolección de residuos" loading="lazy"><span>Recolección de residuos</span></button>
           <button class="photo" type="button" data-photo data-title="Instalación existente"><img src="./foto-instalacion.webp" alt="Instalación del sitio con un ventanal dañado" loading="lazy"><span>Instalación existente</span></button>
           <button class="photo" type="button" data-photo data-title="Observación en la orilla"><img src="./foto-recorrido-orilla.webp" alt="Grupo observa la laguna desde la orilla" loading="lazy"><span>Observación en la orilla</span></button>
-          <button class="photo photo-wide photo-house" type="button" data-photo data-title="Vivienda junto al camino de acceso"><img src="./foto-vivienda-camino.webp" alt="Vivienda clara entre árboles al fondo y un ciclista en el camino de acceso" loading="lazy"><span>Vivienda junto al camino de acceso</span></button>
-          <button class="photo photo-wide photo-house" type="button" data-photo data-title="Vivienda entre la vegetación"><img src="./foto-vivienda-vegetacion.webp" alt="Vivienda con techo oscuro detrás de la vegetación y un ciclista en el camino" loading="lazy"><span>Vivienda entre la vegetación</span></button>
+          <button class="photo photo-wide photo-house" type="button" data-photo data-title="Vivienda junto al camino de acceso"><img src="./foto-vivienda-camino-protegida.webp" alt="Vivienda clara entre árboles al fondo y un ciclista en el camino de acceso" loading="lazy"><span>Vivienda junto al camino de acceso</span></button>
+          <button class="photo photo-wide photo-house" type="button" data-photo data-title="Vivienda entre la vegetación"><img src="./foto-vivienda-vegetacion-protegida.webp" alt="Vivienda con techo oscuro detrás de la vegetación y un ciclista en el camino" loading="lazy"><span>Vivienda entre la vegetación</span></button>
         </div>
+        <section class="gallery-videos" id="videos" aria-labelledby="titulo-videos">
+          <h3 id="titulo-videos">Videos del recorrido</h3>
+          <div class="gallery-video-grid">
+            <figure class="gallery-video-card">
+              <video controls playsinline preload="none" width="720" height="1280"
+                poster="./foto-video-sendero.webp" aria-labelledby="video-sendero-titulo">
+                <source src="https://julianchi.github.io/laguna-del-padre/video-sendero.mp4" type="video/mp4">
+                <a href="https://julianchi.github.io/laguna-del-padre/video-sendero.mp4">Abrir video · Caminata por el sendero</a>
+              </video>
+              <figcaption><span id="video-sendero-titulo">Caminata por el sendero</span><span class="video-length">12 s</span></figcaption>
+            </figure>
+            <figure class="gallery-video-card">
+              <video controls playsinline preload="none" width="720" height="1280"
+                poster="./foto-video-reflejos.webp" aria-labelledby="video-reflejos-titulo">
+                <source src="https://julianchi.github.io/laguna-del-padre/video-reflejos.mp4" type="video/mp4">
+                <a href="https://julianchi.github.io/laguna-del-padre/video-reflejos.mp4">Abrir video · Reflejos sobre el agua</a>
+              </video>
+              <figcaption><span id="video-reflejos-titulo">Reflejos sobre el agua</span><span class="video-length">8 s</span></figcaption>
+            </figure>
+            <figure class="gallery-video-card">
+              <video controls playsinline preload="none" width="720" height="1280"
+                poster="./foto-video-orilla.webp" aria-labelledby="video-orilla-titulo">
+                <source src="https://julianchi.github.io/laguna-del-padre/video-orilla.mp4" type="video/mp4">
+                <a href="https://julianchi.github.io/laguna-del-padre/video-orilla.mp4">Abrir video · La orilla de la laguna</a>
+              </video>
+              <figcaption><span id="video-orilla-titulo">La orilla de la laguna</span><span class="video-length">7 s</span></figcaption>
+            </figure>
+          </div>
+        </section>
       </div>
     </section>
 
