@@ -8,4 +8,4 @@ La ubicación de la laguna en el mapa es aproximada. Para confirmar el acceso y 
 
 ## Gestión de envíos
 
-El enlace del pie de página abre el panel privado alojado en el servidor del proyecto. La cuenta responsable puede consultar los envíos por tipo, buscar un folio y actualizar el estado de atención. El acceso se controla en el servidor con inicio de sesión de ChatGPT. El sitio público de GitHub Pages presenta los contenidos y formularios. El servidor y su base de datos D1 conservan los registros.
+El enlace del pie de página abre el panel privado alojado en el servidor del proyecto. La cuenta responsable puede consultar los envíos por tipo, buscar un folio y actualizar el estado de atención. El propietario genera invitaciones individuales. Cada integrante activado entra con su usuario y su clave personal. El sitio público de GitHub Pages presenta los contenidos y formularios. El servidor y su base de datos D1 conservan los registros.
